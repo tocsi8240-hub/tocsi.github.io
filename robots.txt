@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tocsi8240-hub.github.io/tocsi.github.io/sitemap.xml
